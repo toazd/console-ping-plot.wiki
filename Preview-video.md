@@ -1,0 +1,1 @@
+![preview.gif](https://github.com/toazd/console-ping-plot/blob/master/preview/preview.gif)
